@@ -13,7 +13,7 @@
 
 <img src="https://elvisali029-boop.github.io/readme/titre-apropos.svg" alt="01 · À propos" width="100%">
 
-<img src="https://elvisali029-boop.github.io/readme/terminal.svg?v=6" alt="whoami : Iro007, développeur web et mobile basé à Goma. Des applis qui tiennent le terrain : réseau qui coupe, téléphones modestes, mobile money. Projets : RHEEKA, Kitty, Estory, Rice, Manga_site. Setup : CachyOS, Hyprland, widgets QML maison. Ouvert aux collaborations." width="100%">
+<img src="https://elvisali029-boop.github.io/readme/terminal.svg?v=7" alt="whoami : Iro007, développeur web et mobile basé à Goma. Des applis qui tiennent le terrain : réseau qui coupe, téléphones modestes, mobile money. Projets : RHEEKA, Kitty, Estory, Zunga, Rice. Setup : CachyOS, Hyprland, widgets QML maison. Ouvert aux collaborations." width="100%">
 
 <br><br>
 
@@ -31,11 +31,15 @@
 
 <p align="center"><a href="https://estory-lecture.vercel.app"><b>Ouvrir Estory &rarr;</b></a></p>
 
-<a href="https://elvisali029-boop.github.io/#rice"><img src="https://elvisali029-boop.github.io/readme/rice.svg?v=2" alt="Mon bureau : rice Linux sous Hyprland, widgets QML maison (météo, tâches, paroles, agenda, système, GitHub), texte lisible sur 151 fonds d'écran" width="100%"></a>
+<a href="https://zunga-goma.vercel.app"><img src="https://elvisali029-boop.github.io/readme/zunga.svg?v=1" alt="Zunga : gérer une tontine sans disputes ; ordre tiré au sort, paiements confirmés, registre que rien ne peut effacer. Code source ouvert." width="100%"></a>
+
+<p align="center"><a href="https://zunga-goma.vercel.app"><b>Ouvrir Zunga &rarr;</b></a> &nbsp;·&nbsp; <a href="https://github.com/elvisali029-boop/zunga">Voir le code</a></p>
+
+<a href="https://elvisali029-boop.github.io/#rice"><img src="https://elvisali029-boop.github.io/readme/rice.svg?v=3" alt="Mon bureau : rice Linux sous Hyprland, widgets QML maison (météo, tâches, paroles, agenda, système, GitHub), texte lisible sur 151 fonds d'écran" width="100%"></a>
 
 <p align="center"><a href="https://elvisali029-boop.github.io/#rice"><b>Voir mon bureau &rarr;</b></a></p>
 
-<p align="center"><sub>Versions de test (RHEEKA : paiement simulé). Code privé, montré sur demande.</sub></p>
+<p align="center"><sub>Versions de test (RHEEKA : paiement simulé). Code de Zunga ouvert ; les autres en privé, montrés sur demande.</sub></p>
 
 <p align="center">
   Aussi : <a href="https://github.com/elvisali029-boop/Manga_site"><b>Manga_site</b></a>, un univers d'histoires écrites par de jeunes talents.
@@ -73,7 +77,7 @@
 
 <img src="https://elvisali029-boop.github.io/readme/titre-chiffres.svg" alt="04 · En chiffres" width="100%">
 
-<img src="https://elvisali029-boop.github.io/readme/chiffres.svg?v=4" alt="3 applis en ligne, 600+ tests de base de données, 18 quartiers de Goma, 72 stickers originaux" width="100%">
+<img src="https://elvisali029-boop.github.io/readme/chiffres.svg?v=5" alt="3 applis en ligne, 600+ tests de base de données, 18 quartiers de Goma, 72 stickers originaux" width="100%">
 
 <br>
 
