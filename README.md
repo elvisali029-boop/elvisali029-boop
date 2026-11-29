@@ -13,7 +13,7 @@
 
 <img src="https://elvisali029-boop.github.io/readme/titre-apropos.svg" alt="01 · À propos" width="100%">
 
-<img src="https://elvisali029-boop.github.io/readme/terminal.svg?v=8" alt="whoami : Iro007, développeur web et mobile basé à Goma. Des applis qui tiennent le terrain : réseau qui coupe, téléphones modestes, mobile money. Projets : RHEEKA, Kitty, Estory, Zunga, Jimky, Rice. Setup : CachyOS, Hyprland, widgets QML maison. Ouvert aux collaborations." width="100%">
+<img src="https://elvisali029-boop.github.io/readme/terminal.svg?v=9" alt="whoami : Iro007, développeur web et mobile basé à Goma. Des applis qui tiennent le terrain : réseau qui coupe, téléphones modestes, mobile money. Projets : RHEEKA, Kitty, Estory, Zunga, Jimky, Young Mangaka, Rice. Setup : CachyOS, Hyprland, widgets QML maison. Ouvert aux collaborations." width="100%">
 
 <br><br>
 
@@ -39,15 +39,15 @@
 
 <p align="center"><a href="https://elvisali029-boop.github.io/#jimky"><b>Voir Jimky &rarr;</b></a> &nbsp;·&nbsp; outil personnel, code privé</p>
 
-<a href="https://elvisali029-boop.github.io/#rice"><img src="https://elvisali029-boop.github.io/readme/rice.svg?v=4" alt="Mon bureau : rice Linux sous Hyprland, widgets QML maison (météo, tâches, paroles, agenda, système, GitHub), texte lisible sur 151 fonds d'écran" width="100%"></a>
+<a href="https://young-mangaka.vercel.app"><img src="https://elvisali029-boop.github.io/readme/mangaka.svg?v=1" alt="Young Mangaka : projet d'école en PHP et MariaDB ; les jeunes mangakas publient leurs pages, les lecteurs les lisent, commentent et gardent leurs favoris" width="100%"></a>
+
+<p align="center"><a href="https://young-mangaka.vercel.app"><b>Voir la démo &rarr;</b></a> &nbsp;·&nbsp; <a href="https://github.com/elvisali029-boop/Manga_site">Voir le code</a></p>
+
+<a href="https://elvisali029-boop.github.io/#rice"><img src="https://elvisali029-boop.github.io/readme/rice.svg?v=5" alt="Mon bureau : rice Linux sous Hyprland, widgets QML maison (météo, tâches, paroles, agenda, système, GitHub), texte lisible sur 151 fonds d'écran" width="100%"></a>
 
 <p align="center"><a href="https://elvisali029-boop.github.io/#rice"><b>Voir mon bureau &rarr;</b></a></p>
 
-<p align="center"><sub>Versions de test (RHEEKA : paiement simulé). Code de Zunga ouvert ; les autres en privé, montrés sur demande.</sub></p>
-
-<p align="center">
-  Aussi : <a href="https://github.com/elvisali029-boop/Manga_site"><b>Manga_site</b></a>, un univers d'histoires écrites par de jeunes talents.
-</p>
+<p align="center"><sub>Versions de test (RHEEKA : paiement simulé). Code de Zunga et de Young Mangaka ouvert ; les autres en privé, montrés sur demande.</sub></p>
 
 <br>
 
@@ -67,6 +67,8 @@
   <img src="https://img.shields.io/badge/Vercel-151522?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
   <img src="https://img.shields.io/badge/Android-151522?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android">
   <img src="https://img.shields.io/badge/Capacitor-151522?style=for-the-badge&logo=capacitor&logoColor=119EFF" alt="Capacitor">
+  <img src="https://img.shields.io/badge/PHP-151522?style=for-the-badge&logo=php&logoColor=8892BF" alt="PHP">
+  <img src="https://img.shields.io/badge/MariaDB-151522?style=for-the-badge&logo=mariadb&logoColor=C49A6C" alt="MariaDB">
   <img src="https://img.shields.io/badge/HTML5-151522?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS-151522?style=for-the-badge&logo=css&logoColor=663399" alt="CSS">
   <br>
