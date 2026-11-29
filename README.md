@@ -13,7 +13,7 @@
 
 <img src="https://elvisali029-boop.github.io/readme/titre-apropos.svg" alt="01 · À propos" width="100%">
 
-<img src="https://elvisali029-boop.github.io/readme/terminal.svg?v=7" alt="whoami : Iro007, développeur web et mobile basé à Goma. Des applis qui tiennent le terrain : réseau qui coupe, téléphones modestes, mobile money. Projets : RHEEKA, Kitty, Estory, Zunga, Rice. Setup : CachyOS, Hyprland, widgets QML maison. Ouvert aux collaborations." width="100%">
+<img src="https://elvisali029-boop.github.io/readme/terminal.svg?v=8" alt="whoami : Iro007, développeur web et mobile basé à Goma. Des applis qui tiennent le terrain : réseau qui coupe, téléphones modestes, mobile money. Projets : RHEEKA, Kitty, Estory, Zunga, Jimky, Rice. Setup : CachyOS, Hyprland, widgets QML maison. Ouvert aux collaborations." width="100%">
 
 <br><br>
 
@@ -35,7 +35,11 @@
 
 <p align="center"><a href="https://zunga-goma.vercel.app"><b>Ouvrir Zunga &rarr;</b></a> &nbsp;·&nbsp; <a href="https://github.com/elvisali029-boop/zunga">Voir le code</a></p>
 
-<a href="https://elvisali029-boop.github.io/#rice"><img src="https://elvisali029-boop.github.io/readme/rice.svg?v=3" alt="Mon bureau : rice Linux sous Hyprland, widgets QML maison (météo, tâches, paroles, agenda, système, GitHub), texte lisible sur 151 fonds d'écran" width="100%"></a>
+<a href="https://elvisali029-boop.github.io/#jimky"><img src="https://elvisali029-boop.github.io/readme/jimky.svg?v=1" alt="Jimky : mon assistant IA personnel dans le terminal ; il vérifie dans la documentation, teste son code et me demande avant de toucher à mon PC" width="100%"></a>
+
+<p align="center"><a href="https://elvisali029-boop.github.io/#jimky"><b>Voir Jimky &rarr;</b></a> &nbsp;·&nbsp; outil personnel, code privé</p>
+
+<a href="https://elvisali029-boop.github.io/#rice"><img src="https://elvisali029-boop.github.io/readme/rice.svg?v=4" alt="Mon bureau : rice Linux sous Hyprland, widgets QML maison (météo, tâches, paroles, agenda, système, GitHub), texte lisible sur 151 fonds d'écran" width="100%"></a>
 
 <p align="center"><a href="https://elvisali029-boop.github.io/#rice"><b>Voir mon bureau &rarr;</b></a></p>
 
