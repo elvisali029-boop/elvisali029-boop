@@ -87,6 +87,16 @@
 
 <br>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elvisali029-boop/elvisali029-boop/output/serpent-sombre.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elvisali029-boop/elvisali029-boop/output/serpent.svg">
+    <img src="https://raw.githubusercontent.com/elvisali029-boop/elvisali029-boop/output/serpent-sombre.svg" alt="Un serpent qui mange mes contributions GitHub de l'année" width="100%">
+  </picture>
+</p>
+
+<br>
+
 <img src="https://elvisali029-boop.github.io/readme/titre-contact.svg" alt="05 · Contact" width="100%">
 
 <a href="mailto:elvisali029@gmail.com"><img src="https://elvisali029-boop.github.io/readme/contact.svg" alt="Un projet en tête ? Parlons-en. M'écrire" width="100%"></a>
