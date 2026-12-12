@@ -13,45 +13,41 @@
 
 <img src="https://elvisali029-boop.github.io/readme/titre-apropos.svg" alt="01 · À propos" width="100%">
 
-<img src="https://elvisali029-boop.github.io/readme/terminal.svg?v=10" alt="whoami : Iro007, développeur web et mobile basé à Goma. Des applis qui tiennent le terrain : réseau qui coupe, téléphones modestes, mobile money. Projets : RHEEKA, Kitty, Estory, Zunga, Jimky, Young Mangaka, Osselet, Rice. Setup : CachyOS, Hyprland, widgets QML maison. Ouvert aux collaborations." width="100%">
+<img src="https://elvisali029-boop.github.io/readme/terminal.svg?v=11" alt="whoami : Iro007, développeur web et mobile basé à Goma. Des applis qui tiennent le terrain : réseau qui coupe, téléphones modestes, mobile money. Projets : Kitty, Estory, Zunga, Jimky, Young Mangaka, Osselet, Rice. Setup : CachyOS, Hyprland, widgets QML maison. Ouvert aux collaborations." width="100%">
 
 <br><br>
 
 <img src="https://elvisali029-boop.github.io/readme/titre-projets.svg?v=4" alt="02 · Projets" width="100%">
 
-<a href="https://rheeka.com"><img src="https://elvisali029-boop.github.io/readme/rheeka.svg?v=3" alt="RHEEKA : la marketplace de Goma, paiement en séquestre, livraison à moto" width="100%"></a>
-
-<p align="center"><a href="https://rheeka.com"><b>Ouvrir rheeka.com &rarr;</b></a> &nbsp;·&nbsp; <a href="https://decouvrir.rheeka.com">Découvrir RHEEKA</a></p>
-
-<a href="https://kitty-goma.vercel.app"><img src="https://elvisali029-boop.github.io/readme/kitty.svg?v=3" alt="Kitty : une messagerie avec appels vidéo, groupes, statuts, sondages et stickers maison" width="100%"></a>
+<a href="https://kitty-goma.vercel.app"><img src="https://elvisali029-boop.github.io/readme/kitty.svg?v=4" alt="Kitty : une messagerie avec appels vidéo, groupes, statuts, sondages et stickers maison" width="100%"></a>
 
 <p align="center"><a href="https://kitty-goma.vercel.app"><b>Essayer Kitty &rarr;</b></a></p>
 
-<a href="https://estory-lecture.vercel.app"><img src="https://elvisali029-boop.github.io/readme/estory.svg?v=4" alt="Estory : lire et publier des mangas, webtoons, BD africaines et romans ; en direct, notifications push et appli Android" width="100%"></a>
+<a href="https://estory-lecture.vercel.app"><img src="https://elvisali029-boop.github.io/readme/estory.svg?v=5" alt="Estory : lire et publier des mangas, webtoons, BD africaines et romans ; en direct, notifications push et appli Android" width="100%"></a>
 
 <p align="center"><a href="https://estory-lecture.vercel.app"><b>Ouvrir Estory &rarr;</b></a></p>
 
-<a href="https://zunga-goma.vercel.app"><img src="https://elvisali029-boop.github.io/readme/zunga.svg?v=1" alt="Zunga : gérer une tontine sans disputes ; ordre tiré au sort, paiements confirmés, registre que rien ne peut effacer. Code source ouvert." width="100%"></a>
+<a href="https://zunga-goma.vercel.app"><img src="https://elvisali029-boop.github.io/readme/zunga.svg?v=2" alt="Zunga : gérer une tontine sans disputes ; ordre tiré au sort, paiements confirmés, registre que rien ne peut effacer. Code source ouvert." width="100%"></a>
 
 <p align="center"><a href="https://zunga-goma.vercel.app"><b>Ouvrir Zunga &rarr;</b></a> &nbsp;·&nbsp; <a href="https://github.com/elvisali029-boop/zunga">Voir le code</a></p>
 
-<a href="https://elvisali029-boop.github.io/#jimky"><img src="https://elvisali029-boop.github.io/readme/jimky.svg?v=1" alt="Jimky : mon assistant IA personnel dans le terminal ; il vérifie dans la documentation, teste son code et me demande avant de toucher à mon PC" width="100%"></a>
+<a href="https://elvisali029-boop.github.io/#jimky"><img src="https://elvisali029-boop.github.io/readme/jimky.svg?v=2" alt="Jimky : mon assistant IA personnel dans le terminal ; il vérifie dans la documentation, teste son code et me demande avant de toucher à mon PC" width="100%"></a>
 
 <p align="center"><a href="https://elvisali029-boop.github.io/#jimky"><b>Voir Jimky &rarr;</b></a> &nbsp;·&nbsp; outil personnel, code privé</p>
 
-<a href="https://young-mangaka.vercel.app"><img src="https://elvisali029-boop.github.io/readme/mangaka.svg?v=1" alt="Young Mangaka : projet d'école en PHP et MariaDB ; les jeunes mangakas publient leurs pages, les lecteurs les lisent, commentent et gardent leurs favoris" width="100%"></a>
+<a href="https://young-mangaka.vercel.app"><img src="https://elvisali029-boop.github.io/readme/mangaka.svg?v=2" alt="Young Mangaka : projet d'école en PHP et MariaDB ; les jeunes mangakas publient leurs pages, les lecteurs les lisent, commentent et gardent leurs favoris" width="100%"></a>
 
 <p align="center"><a href="https://young-mangaka.vercel.app"><b>Voir la démo &rarr;</b></a> &nbsp;·&nbsp; <a href="https://github.com/elvisali029-boop/Manga_site">Voir le code</a></p>
 
-<a href="https://osselet.vercel.app"><img src="https://elvisali029-boop.github.io/readme/osselet.svg?v=1" alt="Osselet : studio d'animation 2D dans le navigateur ; personnages à os qu'on plie à la souris, image par image par-dessus, export vidéo fait sur l'appareil" width="100%"></a>
+<a href="https://osselet.vercel.app"><img src="https://elvisali029-boop.github.io/readme/osselet.svg?v=2" alt="Osselet : studio d'animation 2D dans le navigateur ; personnages à os qu'on plie à la souris, image par image par-dessus, export vidéo fait sur l'appareil" width="100%"></a>
 
 <p align="center"><a href="https://osselet.vercel.app"><b>Essayer Osselet &rarr;</b></a> &nbsp;·&nbsp; démo « Pétales de cerisier » dans Nouveau projet</p>
 
-<a href="https://elvisali029-boop.github.io/#rice"><img src="https://elvisali029-boop.github.io/readme/rice.svg?v=6" alt="Mon bureau : rice Linux sous Hyprland, widgets QML maison (météo, tâches, paroles, agenda, système, GitHub), texte lisible sur 151 fonds d'écran" width="100%"></a>
+<a href="https://elvisali029-boop.github.io/#rice"><img src="https://elvisali029-boop.github.io/readme/rice.svg?v=7" alt="Mon bureau : rice Linux sous Hyprland, widgets QML maison (météo, tâches, paroles, agenda, système, GitHub), texte lisible sur 151 fonds d'écran" width="100%"></a>
 
 <p align="center"><a href="https://elvisali029-boop.github.io/#rice"><b>Voir mon bureau &rarr;</b></a></p>
 
-<p align="center"><sub>Versions de test (RHEEKA : paiement simulé). Code de Zunga et de Young Mangaka ouvert ; les autres en privé, montrés sur demande.</sub></p>
+<p align="center"><sub>Code de Zunga et de Young Mangaka ouvert ; les autres en privé, montrés sur demande.</sub></p>
 
 <br>
 
