@@ -13,7 +13,7 @@
 
 <img src="https://elvisali029-boop.github.io/readme/titre-apropos.svg" alt="01 · À propos" width="100%">
 
-<img src="https://elvisali029-boop.github.io/readme/terminal.svg?v=11" alt="whoami : Iro007, développeur web et mobile basé à Goma. Des applis qui tiennent le terrain : réseau qui coupe, téléphones modestes, mobile money. Projets : Kitty, Estory, Zunga, Jimky, Young Mangaka, Osselet, Rice. Setup : CachyOS, Hyprland, widgets QML maison. Ouvert aux collaborations." width="100%">
+<img src="https://elvisali029-boop.github.io/readme/terminal.svg?v=12" alt="whoami : Iro007, développeur web et mobile basé à Goma. Des applis qui tiennent le terrain : réseau qui coupe, téléphones modestes, mobile money. Projets : Kitty, Kimy, Estory, Zunga, Jimky, Young Mangaka, Osselet, Rice. Setup : CachyOS, Hyprland, widgets QML maison. Ouvert aux collaborations." width="100%">
 
 <br><br>
 
@@ -43,7 +43,11 @@
 
 <p align="center"><a href="https://osselet.vercel.app"><b>Essayer Osselet &rarr;</b></a> &nbsp;·&nbsp; démo « Pétales de cerisier » dans Nouveau projet</p>
 
-<a href="https://elvisali029-boop.github.io/#rice"><img src="https://elvisali029-boop.github.io/readme/rice.svg?v=7" alt="Mon bureau : rice Linux sous Hyprland, widgets QML maison (météo, tâches, paroles, agenda, système, GitHub), texte lisible sur 151 fonds d'écran" width="100%"></a>
+<a href="https://kimy-vitrine.vercel.app"><img src="https://elvisali029-boop.github.io/readme/kimy.svg?v=1" alt="Kimy : la place de marché de Goma ; produits, services et locations, paiement Mobile Money retenu jusqu'à la remise par QR code, Kimy l'assistante animée qui envoie les notifications" width="100%"></a>
+
+<p align="center"><a href="https://kimy-vitrine.vercel.app"><b>Découvrir Kimy &rarr;</b></a> &nbsp;·&nbsp; code source privé</p>
+
+<a href="https://elvisali029-boop.github.io/#rice"><img src="https://elvisali029-boop.github.io/readme/rice.svg?v=8" alt="Mon bureau : rice Linux sous Hyprland, widgets QML maison (météo, tâches, paroles, agenda, système, GitHub), texte lisible sur 151 fonds d'écran" width="100%"></a>
 
 <p align="center"><a href="https://elvisali029-boop.github.io/#rice"><b>Voir mon bureau &rarr;</b></a></p>
 
