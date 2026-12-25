@@ -13,7 +13,7 @@
 
 <img src="https://elvisali029-boop.github.io/readme/titre-apropos.svg" alt="01 · À propos" width="100%">
 
-<img src="https://elvisali029-boop.github.io/readme/terminal.svg?v=12" alt="whoami : Iro007, développeur web et mobile basé à Goma. Des applis qui tiennent le terrain : réseau qui coupe, téléphones modestes, mobile money. Projets : Kitty, Kimy, Estory, Zunga, Jimky, Young Mangaka, Osselet, Rice. Setup : CachyOS, Hyprland, widgets QML maison. Ouvert aux collaborations." width="100%">
+<img src="https://elvisali029-boop.github.io/readme/terminal.svg?v=13" alt="whoami : Iro007, développeur web et mobile basé à Goma. Des applis qui tiennent le terrain : réseau qui coupe, téléphones modestes, mobile money. Projets : Kitty, Kimy, Estory, Zunga, Jimky, Young Mangaka, Osselet, APOCALIPS, Tokimy, Rice. Setup : CachyOS, Hyprland, widgets QML maison. Ouvert aux collaborations." width="100%">
 
 <br><br>
 
@@ -43,15 +43,23 @@
 
 <p align="center"><a href="https://osselet.vercel.app"><b>Essayer Osselet &rarr;</b></a> &nbsp;·&nbsp; démo « Pétales de cerisier » dans Nouveau projet</p>
 
-<a href="https://kimy-vitrine.vercel.app"><img src="https://elvisali029-boop.github.io/readme/kimy.svg?v=1" alt="Kimy : la place de marché de Goma ; produits, services et locations, paiement Mobile Money retenu jusqu'à la remise par QR code, Kimy l'assistante animée qui envoie les notifications" width="100%"></a>
+<a href="https://kimy-vitrine.vercel.app"><img src="https://elvisali029-boop.github.io/readme/kimy.svg?v=2" alt="Kimy : place de marché ; produits, services et locations, paiement Mobile Money retenu jusqu'à la remise par QR code ; Kimy, l'assistante, discute, cherche des annonces et suit les commandes" width="100%"></a>
 
 <p align="center"><a href="https://kimy-vitrine.vercel.app"><b>Découvrir Kimy &rarr;</b></a> &nbsp;·&nbsp; code source privé</p>
 
-<a href="https://elvisali029-boop.github.io/#rice"><img src="https://elvisali029-boop.github.io/readme/rice.svg?v=8" alt="Mon bureau : rice Linux sous Hyprland, widgets QML maison (météo, tâches, paroles, agenda, système, GitHub), texte lisible sur 151 fonds d'écran" width="100%"></a>
+<a href="https://apocalips.vercel.app"><img src="https://elvisali029-boop.github.io/readme/apocalips.svg?v=1" alt="APOCALIPS : jeu de plateforme et de tir en 2D, gratuit, en français, sur PC, Android et navigateur" width="100%"></a>
+
+<p align="center"><a href="https://apocalips.vercel.app"><b>Jouer à APOCALIPS &rarr;</b></a> &nbsp;·&nbsp; gratuit, code source privé</p>
+
+<a href="https://github.com/elvisali029-boop/tokimy"><img src="https://elvisali029-boop.github.io/readme/tokimy.svg?v=1" alt="Tokimy : horloges et widgets libres pour Hyprland, avec effet de profondeur ; projet communautaire avec atheon006" width="100%"></a>
+
+<p align="center"><a href="https://github.com/elvisali029-boop/tokimy"><b>Voir Tokimy et son code &rarr;</b></a> &nbsp;·&nbsp; avec <a href="https://github.com/atheon006">atheon006</a></p>
+
+<a href="https://elvisali029-boop.github.io/#rice"><img src="https://elvisali029-boop.github.io/readme/rice.svg?v=9" alt="Mon bureau : rice Linux sous Hyprland, widgets QML maison (météo, tâches, paroles, agenda, système, GitHub), texte lisible sur 151 fonds d'écran" width="100%"></a>
 
 <p align="center"><a href="https://elvisali029-boop.github.io/#rice"><b>Voir mon bureau &rarr;</b></a></p>
 
-<p align="center"><sub>Code de Zunga et de Young Mangaka ouvert ; les autres en privé, montrés sur demande.</sub></p>
+<p align="center"><sub>Code de Zunga, de Young Mangaka et de Tokimy ouvert ; les autres en privé, montrés sur demande.</sub></p>
 
 <br>
 
@@ -80,6 +88,7 @@
   <img src="https://img.shields.io/badge/Hyprland-151522?style=for-the-badge&logo=hyprland&logoColor=58E1FF" alt="Hyprland">
   <img src="https://img.shields.io/badge/QML-151522?style=for-the-badge&logo=qt&logoColor=41CD52" alt="QML">
   <img src="https://img.shields.io/badge/Lua-151522?style=for-the-badge&logo=lua&logoColor=7B8CFF" alt="Lua">
+  <img src="https://img.shields.io/badge/Godot-151522?style=for-the-badge&logo=godotengine&logoColor=478CBF" alt="Godot">
   <img src="https://img.shields.io/badge/Python-151522?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python">
 </p>
 
@@ -87,7 +96,7 @@
 
 <img src="https://elvisali029-boop.github.io/readme/titre-chiffres.svg" alt="04 · En chiffres" width="100%">
 
-<img src="https://elvisali029-boop.github.io/readme/chiffres.svg?v=5" alt="3 applis en ligne, 600+ tests de base de données, 18 quartiers de Goma, 72 stickers originaux" width="100%">
+<img src="https://elvisali029-boop.github.io/readme/chiffres.svg?v=6" alt="5 applis en ligne, 600+ tests de base de données, 18 quartiers de Goma, 72 stickers originaux" width="100%">
 
 <br>
 
